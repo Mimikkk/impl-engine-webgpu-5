@@ -1,0 +1,14 @@
+---
+title: Engine primer
+description: Minimal WebGPU triangle demo wired through the engine packages.
+---
+
+import { TriangleCanvas } from "@nimir/engine-react";
+
+This page loads a React canvas that calls `createTriangleDemo` from `@nimir/engine-core`. Use a **WebGPU-capable** browser (e.g. current Chrome or Edge).
+
+## Live demo
+
+<TriangleCanvas client:only="react" />
+
+The WebGPU sample draws a single full-screen triangle in clip space with per-vertex RGB colors, cleared each frame.

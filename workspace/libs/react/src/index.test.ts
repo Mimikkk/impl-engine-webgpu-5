@@ -1,9 +1,12 @@
 import { describe, expect, it } from "vitest";
-import { web } from "./index.js";
+import { TriangleCanvas, engine } from "./index.js";
 
-describe("web", () => {
-  it("re-exports engine", () => {
-    expect(web.engine).toBeDefined();
-    expect(web.engine.foo).toBe("bar");
+describe("engine-react", () => {
+  it("re-exports engine metadata", () => {
+    expect(engine.name).toBe("@nimir/engine-core");
+  });
+
+  it("exports TriangleCanvas", () => {
+    expect(typeof TriangleCanvas).toBe("function");
   });
 });

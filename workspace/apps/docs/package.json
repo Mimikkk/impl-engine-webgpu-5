@@ -5,12 +5,22 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "bun run --bun vite",
-    "build": "bun run --bun vite build",
-    "preview": "bun run --bun vite preview"
+    "dev": "node ./node_modules/astro/bin/astro.mjs dev",
+    "build": "node ./node_modules/astro/bin/astro.mjs build",
+    "preview": "node ./node_modules/astro/bin/astro.mjs preview"
   },
   "dependencies": {
+    "@astrojs/mdx": "^5.0.3",
+    "@astrojs/react": "^5.0.2",
+    "@astrojs/starlight": "^0.38.2",
     "@nimir/engine-core": "workspace:*",
-    "@nimir/engine-react": "workspace:*"
+    "@nimir/engine-react": "workspace:*",
+    "astro": "^6.1.3",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3"
   }
 }

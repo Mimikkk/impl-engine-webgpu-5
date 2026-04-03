@@ -2,9 +2,9 @@
   "$schema": "https://json.schemastore.org/tsconfig",
   "extends": "../../../tsconfig.shared.json",
   "compilerOptions": {
-    "types": ["vite/client", "node"],
-    "jsx": "react-jsx"
+    "jsx": "react-jsx",
+    "jsxImportSource": "react"
   },
-  "include": ["src/**/*.ts", "src/**/*.tsx", "vite.config.ts"],
+  "include": ["src/**/*", "astro.config.mjs"],
   "references": [{ "path": "../../libs/engine" }, { "path": "../../libs/react" }]
 }
