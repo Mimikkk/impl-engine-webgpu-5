@@ -13,6 +13,7 @@ export default defineConfig({
     starlight({
       title: "Nimir Engine",
       description: "WebGPU engine documentation and examples",
+      customCss: ["./src/styles/playground.css"],
       sidebar: [
         { label: "Home", link: "/" },
         {

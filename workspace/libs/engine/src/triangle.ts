@@ -3,7 +3,7 @@
  * All GPU access happens inside this module's async entry; no top-level `navigator` use.
  */
 
-const shaderSource = `
+const defaultShaderSource = `
 struct VertexOutput {
   @builtin(position) clip_pos: vec4f,
   @location(0) color: vec4f,
@@ -37,7 +37,15 @@ export type TriangleDemo = {
   destroy(): void;
 };
 
-export async function createTriangleDemo(canvas: HTMLCanvasElement): Promise<TriangleDemo> {
+export type CreateTriangleDemoOptions = {
+  /** Full WGSL source for the render pipeline shader module. Defaults to the built-in triangle demo. */
+  shaderSource?: string;
+};
+
+export async function createTriangleDemo(
+  canvas: HTMLCanvasElement,
+  options?: CreateTriangleDemoOptions,
+): Promise<TriangleDemo> {
   const gpu = navigator.gpu;
   if (!gpu) {
     throw new Error("WebGPU is not available in this browser");
@@ -55,7 +63,9 @@ export async function createTriangleDemo(canvas: HTMLCanvasElement): Promise<Tri
   }
 
   const presentationFormat = gpu.getPreferredCanvasFormat();
-  const shaderModule = device.createShaderModule({ code: shaderSource });
+  const shaderModule = device.createShaderModule({
+    code: options?.shaderSource ?? defaultShaderSource,
+  });
 
   const pipeline = device.createRenderPipeline({
     layout: "auto",

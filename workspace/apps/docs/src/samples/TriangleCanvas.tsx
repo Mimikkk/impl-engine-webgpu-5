@@ -5,6 +5,8 @@ export type TriangleCanvasProps = {
   className?: string;
   width?: number;
   height?: number;
+  /** When set, replaces the built-in WGSL; updates reinitialize WebGPU. */
+  shaderSource?: string;
 };
 
 /**
@@ -15,6 +17,7 @@ export function TriangleCanvas({
   className,
   width = 640,
   height = 400,
+  shaderSource,
 }: TriangleCanvasProps) {
   const ref = useRef<HTMLCanvasElement>(null);
   const [error, setError] = useState<string | null>(null);
@@ -29,7 +32,7 @@ export function TriangleCanvas({
 
     void (async () => {
       try {
-        const d = await createTriangleDemo(canvas);
+        const d = await createTriangleDemo(canvas, shaderSource ? { shaderSource } : undefined);
         if (!alive) {
           d.destroy();
           return;
@@ -46,7 +49,7 @@ export function TriangleCanvas({
       alive = false;
       demo?.destroy();
     };
-  }, []);
+  }, [shaderSource, width, height]);
 
   return (
     <div className={className} style={{ maxWidth: `${width}px` }}>

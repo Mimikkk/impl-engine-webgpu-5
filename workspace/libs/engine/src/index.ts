@@ -1,4 +1,8 @@
-export { createTriangleDemo, type TriangleDemo } from "./triangle";
+export {
+  createTriangleDemo,
+  type CreateTriangleDemoOptions,
+  type TriangleDemo,
+} from "./triangle";
 
 export const engine = {
   name: "@nimir/engine-core",
