@@ -1,3 +1,11 @@
+.not-content code {
+  overflow-wrap: normal;
+}
+
+.cm-gutterElement {
+  font-size: 12px;
+}
+
 :root {
   --sl-content-width: min(100%, 64rem);
 }

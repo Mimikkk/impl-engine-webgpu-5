@@ -78,13 +78,17 @@ export default function App() {
 /** Sandpack repl: edit `triangle.ts` (WGSL + setup) and see the canvas refresh. */
 export function TrianglePlayground() {
   return (
-    <div className="triangle-playground" style={{ marginTop: "1rem" }}>
+    <div className="not-content triangle-playground">
       <Sandpack
         template="react-ts"
         theme="dark"
         options={{
+          autoReload: true,
           editorHeight: 800,
-          resizablePanels: true,
+          editorWidthPercentage: 70,
+          classes: {
+            "sp-layout": "sp-layout-custom",
+          },
           showTabs: true,
           showLineNumbers: true,
           activeFile: "/triangle.ts",
