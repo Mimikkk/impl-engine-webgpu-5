@@ -20,6 +20,10 @@ export default defineConfig({
           label: "Guides",
           items: ["guides/engine-primer"],
         },
+        {
+          label: "Samples",
+          items: ["samples/playground"],
+        },
       ],
     }),
     mdx({ optimize: false }),
