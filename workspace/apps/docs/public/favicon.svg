@@ -1,6 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
-  <rect width="32" height="32" rx="6" fill="#14141a"/>
-  <path fill="#c45c68" d="M16 6 26 24H6L16 6Z"/>
-  <path fill="#5cb88a" d="m9 22 4.5-9L18 22H9Z" opacity="0.9"/>
-  <path fill="#6b8cff" d="M14 22h9l-4.5-8L14 22Z" opacity="0.9"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" fill="none" role="img" aria-label="Nimir Engine">
+  <style>
+    .a { fill: #ff5555; stroke: #ff8888; stroke-width: 0.5; }
+    .b { fill: #22ff88; stroke: #55ffaa; stroke-width: 0.5; }
+    .c { fill: #4488ff; stroke: #66aaff; stroke-width: 0.5; }
+    @media (prefers-color-scheme: light) {
+      .a { fill: #ff3333; stroke: #ff6666; stroke-width: 0.5; }
+      .b { fill: #00cc66; stroke: #22dd77; stroke-width: 0.5; }
+      .c { fill: #2266ff; stroke: #4488ff; stroke-width: 0.5; }
+    }
+  </style>
+  <g transform="rotate(10 16 16)">
+    <path class="a" d="M16 4 7 16h18z" />
+    <path class="b" d="M12 16 5 26h11V16z" />
+    <path class="c" d="M16 16v14h11l-7-14z" />
+  </g>
 </svg>
