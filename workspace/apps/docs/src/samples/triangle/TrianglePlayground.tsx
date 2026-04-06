@@ -12,7 +12,7 @@ export function TrianglePlayground() {
         options={{
           autoReload: true,
           editorHeight: 800,
-          editorWidthPercentage: 70,
+          editorWidthPercentage: 60,
           showTabs: true,
           showLineNumbers: true,
           showConsole: true,

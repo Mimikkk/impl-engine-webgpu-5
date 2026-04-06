@@ -52,7 +52,10 @@ export function TriangleCanvas({
   }, [shaderSource, width, height]);
 
   return (
-    <div className={className} style={{ maxWidth: `${width}px` }}>
+    <div
+      className={className}
+      style={{ borderRadius: 6, overflow: "hidden", maxWidth: `${width}px` }}
+    >
       <canvas
         ref={ref}
         width={width}

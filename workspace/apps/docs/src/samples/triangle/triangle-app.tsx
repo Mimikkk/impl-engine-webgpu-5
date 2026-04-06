@@ -36,6 +36,8 @@ export default function App() {
   return (
     <div
       style={{
+        borderRadius: 4,
+        overflow: "hidden",
         width: "100%",
         height: "100%",
         minHeight: 220,
