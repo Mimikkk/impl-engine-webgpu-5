@@ -10,10 +10,10 @@
     "preview": "bunx --bun astro preview"
   },
   "dependencies": {
-    "@codesandbox/sandpack-react": "^2.20.0",
     "@astrojs/mdx": "^5.0.3",
     "@astrojs/react": "^5.0.2",
     "@astrojs/starlight": "^0.38.2",
+    "@codesandbox/sandpack-react": "^2.20.0",
     "@nimir/engine-core": "workspace:*",
     "@nimir/engine-react": "workspace:*",
     "astro": "^6.1.3",
@@ -22,6 +22,7 @@
   },
   "devDependencies": {
     "@types/react": "^19.2.14",
-    "@types/react-dom": "^19.2.3"
+    "@types/react-dom": "^19.2.3",
+    "@webgpu/types": "^0.1.69"
   }
 }

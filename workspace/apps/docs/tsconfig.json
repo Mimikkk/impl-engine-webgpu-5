@@ -4,7 +4,7 @@
   "compilerOptions": {
     "jsx": "react-jsx",
     "jsxImportSource": "react",
-    "types": ["bun", "vite/client"]
+    "types": ["bun", "vite/client", "@webgpu/types"]
   },
   "include": ["src/**/*", "astro.config.mts"],
   "references": [{ "path": "../../libs/engine" }, { "path": "../../libs/react" }]

@@ -2,7 +2,7 @@ export {
   createTriangleDemo,
   type CreateTriangleDemoOptions,
   type TriangleDemo,
-} from "./triangle";
+} from "../../../apps/docs/src/samples/triangle/triangle-code.ts";
 
 export const engine = {
   name: "@nimir/engine-core",

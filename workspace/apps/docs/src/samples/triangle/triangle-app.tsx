@@ -1,8 +1,5 @@
-import { Sandpack } from "@codesandbox/sandpack-react";
-import triangleModuleSource from "../../../../libs/engine/src/triangle.ts?raw";
-
-const appSource = `import { useEffect, useRef, useState } from "react";
-import { createTriangleDemo } from "./triangle";
+import { useEffect, useRef, useState } from "react";
+import { createTriangleDemo } from "./triangle-code";
 
 export default function App() {
   const ref = useRef<HTMLCanvasElement>(null);
@@ -70,35 +67,6 @@ export default function App() {
           {error}
         </pre>
       ) : null}
-    </div>
-  );
-}
-`;
-
-/** Sandpack repl: edit `triangle.ts` (WGSL + setup) and see the canvas refresh. */
-export function TrianglePlayground() {
-  return (
-    <div className="not-content triangle-playground">
-      <Sandpack
-        template="react-ts"
-        theme="dark"
-        options={{
-          autoReload: true,
-          editorHeight: 800,
-          editorWidthPercentage: 70,
-          classes: {
-            "sp-layout": "sp-layout-custom",
-          },
-          showTabs: true,
-          showLineNumbers: true,
-          activeFile: "/triangle.ts",
-          visibleFiles: ["/triangle.ts", "/App.tsx"],
-        }}
-        files={{
-          "/triangle.ts": triangleModuleSource,
-          "/App.tsx": appSource,
-        }}
-      />
     </div>
   );
 }

@@ -18,7 +18,7 @@ export default defineConfig({
         { label: "Home", link: "/" },
         {
           label: "Guides",
-          items: ["guides/engine-primer"],
+          items: ["guides/introduction"],
         },
         {
           label: "Samples",
@@ -26,7 +26,7 @@ export default defineConfig({
         },
       ],
     }),
-    mdx({ optimize: false }),
+    mdx(),
     react(),
   ],
   vite: {

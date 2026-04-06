@@ -1,5 +1,5 @@
-import { createTriangleDemo } from "@nimir/engine-core";
 import { useEffect, useRef, useState } from "react";
+import { createTriangleDemo } from "./triangle-code";
 
 export type TriangleCanvasProps = {
   className?: string;
