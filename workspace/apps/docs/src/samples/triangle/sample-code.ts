@@ -4,19 +4,16 @@
  */
 import defaultShaderSource from "./triangle-shader.wgsl?raw";
 
-export type TriangleDemo = {
+export type Destroy = {
   destroy(): void;
 };
 
-export type CreateTriangleDemoOptions = {
+export type MainOptions = {
   /** Full WGSL source for the render pipeline shader module. Defaults to the built-in triangle demo. */
   shaderSource?: string;
 };
 
-export async function createTriangleDemo(
-  canvas: HTMLCanvasElement,
-  options?: CreateTriangleDemoOptions,
-): Promise<TriangleDemo> {
+export async function main(canvas: HTMLCanvasElement, options?: MainOptions): Promise<Destroy> {
   const gpu = navigator.gpu;
   if (!gpu) {
     throw new Error("WebGPU is not available in this browser");

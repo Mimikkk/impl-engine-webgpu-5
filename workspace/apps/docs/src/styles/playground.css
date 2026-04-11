@@ -1,21 +1,7 @@
-.not-content code {
-  overflow-wrap: normal;
-}
-
 .cm-gutterElement {
   font-size: 12px;
 }
 
-:root {
-  --sl-content-width: min(100%, 64rem);
-
-  &:has(.no-margins) {
-    --sl-content-width: 100%;
-  }
-}
-
-@media (max-width: 700px) {
-  :root {
-    --sl-content-width: 100%;
-  }
+&:has(.not-content) {
+  --sl-content-width: 100%;
 }
